@@ -1,4 +1,6 @@
 # w1_description
 w1's urdf
-main是纯urdf，不带有gazebo插件以及transmission
+# ros1_gazebo
+带有gazebo插件以及transmission
+可以直接用于ros1的rl_sar的编译
 
